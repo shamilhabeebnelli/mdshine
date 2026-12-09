@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="52" fill="#0b1220"/>
+  <!-- document page with folded corner -->
+  <path d="M60 44 h74 l34 34 v112 a10 10 0 0 1 -10 10 H60 a10 10 0 0 1 -10 -10 V54 a10 10 0 0 1 10 -10 z"
+        fill="none" stroke="#38bdf8" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M134 44 v34 h34" fill="none" stroke="#38bdf8" stroke-width="10" stroke-linejoin="round"/>
+  <!-- bold N on the page -->
+  <path d="M74 166 v-56 h13 l32 36 v-36 h15 v56 h-13 l-32 -36 v36 z" fill="#f8fafc"/>
+  <!-- shine rays top right -->
+  <g stroke="#facc15" stroke-width="8" stroke-linecap="round">
+    <line x1="186" y1="66" x2="198" y2="54"/>
+    <line x1="194" y1="86" x2="210" y2="80"/>
+    <line x1="180" y1="44" x2="186" y2="30"/>
+  </g>
+</svg>
